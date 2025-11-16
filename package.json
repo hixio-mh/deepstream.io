@@ -62,7 +62,7 @@
     "glob": "^7.1.6",
     "http-shutdown": "^1.2.2",
     "http-status": "^1.4.2",
-    "js-yaml": "^3.14.0",
+    "js-yaml": "^4.1.1",
     "mqtt-connection": "^4.0.0",
     "needle": "^2.5.0",
     "pino": "^6.3.2",
